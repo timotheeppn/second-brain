@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Copie de référence.** Ce dépôt est une copie de [jonathan-is-working/second-brain](https://github.com/jonathan-is-working/second-brain), gardée telle quelle. Ses idées (journal Markdown écrit en vrac, tâches et dates reconnues automatiquement, validation avant d'écrire) ont inspiré la **note du jour** de mon tableau de bord personnel Jarvis, réécrite en Python : voir [mon profil](https://github.com/timotheeppn). Tout le mérite de ce code revient à son auteur ; licence MIT / Apache-2.0 d'origine.
+
 <div align="center">
 
 # 🧠 Second Brain
